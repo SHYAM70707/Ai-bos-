@@ -1,0 +1,4 @@
+GST Late Fee Rule:
+Late Fee = Delay days × 50
+Nil Return = Delay days × 20
+Interest = Tax Amount × 18% ÷ 365 × Delay days
